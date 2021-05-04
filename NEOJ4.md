@@ -1,2 +1,0 @@
-Información: Por favor revise la imagen en el repositorio, esta es de un tamaño muy grande como para observarse correctamente en esta wiki.
-<img src ="https://github.com/PlataformasWeb-P-AA2021/consulta1bim-SantiagoDGarcia/blob/3ebf492a915426d54215ad9a47801837e11b2621/elaborado.jpg">
